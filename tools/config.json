@@ -1,0 +1,33 @@
+{
+ "n": 3346,
+ "name": "Probability Play Pattern Finder",
+ "function": "spots the pattern in dice and coins from three values and predicts a later term",
+ "palette": "#facc15",
+ "layout": "split",
+ "port": 33460,
+ "defaults": [
+  6.0,
+  12.0,
+  24.0,
+  12.0
+ ],
+ "result": [
+  402.0,
+  6.0,
+  6.0,
+  9.0
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"22\" width=\"76\" height=\"76\" rx=\"16\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><circle cx=\"42\" cy=\"42\" r=\"8\" fill=\"#facc15\"/><circle cx=\"78\" cy=\"42\" r=\"8\" fill=\"#facc15\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"#facc15\"/><circle cx=\"42\" cy=\"78\" r=\"8\" fill=\"#facc15\"/><circle cx=\"78\" cy=\"78\" r=\"8\" fill=\"#facc15\"/></svg>"
+}
